@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Project Vortex — OG FN Project</title>
+  <meta name="description" content="Project Vortex — downloads for Game Server, Launcher, Build, and Radmin connection to Vortex servers." />
+  <style>
+    :root{--bg:#0b1020;--card:#0f1724;--accent:#6ee7b7;--muted:#9aa6bd}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;background:linear-gradient(180deg,#05060a 0%,#081028 100%);color:#e6eef8;-webkit-font-smoothing:antialiased}
+    .container{max-width:980px;margin:48px auto;padding:24px;position:relative}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .logo-section{display:flex;align-items:center;gap:16px}
+    .logo{width:72px;height:72px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#60a5fa);display:flex;align-items:center;justify-content:center;color:#04202a;font-weight:800;font-size:22px;box-shadow:0 8px 30px rgba(6,10,22,.6)}
+    h1{margin:0;font-size:32px}
+    p.lead{color:var(--muted);margin-top:8px}
+
+    .discord-btn{background:linear-gradient(90deg,#5865f2,#4752c4);color:white;padding:10px 16px;border-radius:8px;font-weight:600;text-decoration:none;box-shadow:0 4px 20px rgba(88,101,242,.3);transition:transform .2s ease,box-shadow .2s ease}
+    .discord-btn:hover{transform:translateY(-2px);box-shadow:0 6px 24px rgba(88,101,242,.5)}
+
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.04);padding:20px;border-radius:14px;margin-top:20px;box-shadow:0 6px 30px rgba(2,6,23,.5)}
+    .downloads{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:12px}
+    .dl{background:rgba(255,255,255,0.02);padding:14px;border-radius:10px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+    .dl h3{margin:0;font-size:16px}
+    .dl p{margin:0;color:var(--muted);font-size:13px}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#60a5fa);color:#022; font-weight:700;text-decoration:none;border:0;cursor:pointer}
+    footer{margin-top:22px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;align-items:center}
+
+    @media (max-width:560px){h1{font-size:24px}.logo{width:56px;height:56px}.discord-btn{padding:8px 12px;font-size:14px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo-section">
+        <div class="logo">PV</div>
+        <div>
+          <h1>Project Vortex</h1>
+          <p class="lead">OG FN project — quick downloads for the server, launcher, build, and Radmin connection.</p>
+        </div>
+      </div>
+      <a href="https://discord.gg/nKjrr5tsAY" class="discord-btn" target="_blank" rel="noopener noreferrer">Join Discord</a>
+    </header>
+
+    <section class="card" aria-labelledby="downloads-heading">
+      <h2 id="downloads-heading">Downloads</h2>
+      <p class="lead">Click a button below to open the corresponding download in a new tab.</p>
+
+      <div class="downloads">
+        <div class="dl">
+          <h3>Game Server</h3>
+          <p>Official game server package for Project Vortex.</p>
+          <a class="btn" href="https://gofile.io/d/WfKopT" target="_blank" rel="noopener noreferrer">Download game server</a>
+        </div>
+
+        <div class="dl">
+          <h3>Launcher</h3>
+          <p>Reboot-based launcher. (GitHub releases)</p>
+          <a class="btn" href="https://github.com/Auties00/Reboot-Launcher/releases" target="_blank" rel="noopener noreferrer">Download launcher</a>
+        </div>
+
+        <div class="dl">
+          <h3>Build</h3>
+          <p>Compressed build archive. (RAR)</p>
+          <a class="btn" href="https://public.simplyblk.xyz/19.10.rar" target="_blank" rel="noopener noreferrer">Download build</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="radmin-heading">
+      <h2 id="radmin-heading">Radmin Access</h2>
+      <p class="lead">Connect to the official Vortex servers using Radmin. Scroll down to find the credentials below.</p>
+
+      <div class="downloads">
+        <div class="dl">
+          <h3>Radmin</h3>
+          <p>This will connect you to <strong>Vortex servers</strong> through Radmin for multiplayer and management.</p>
+          <p style="margin:0;font-size:14px">Name: <strong>Vortexfn</strong></p>
+          <p style="margin:0;font-size:14px">Password: <strong>123456</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="tutorial-heading">
+      <h2 id="tutorial-heading">Project Vortex Tutorial</h2>
+      <p class="lead">Watch this tutorial to learn how to set up and use Project Vortex.</p>
+      <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px;margin-top:10px;">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/W-HF7lC-SRc?si=oA2dmCbnt4EiVrD8" title="Project Vortex Tutorial" frameborder="0" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"></iframe>
+      </div>
+    </section>
+
+    <footer>
+      <div>Created for <strong>Project Vortex</strong></div>
+      <div>Need edits? Add a changelog, screenshots, or installer instructions.</div>
+    </footer>
+  </div>
+</body>
+</html>
